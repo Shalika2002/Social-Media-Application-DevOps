@@ -1,0 +1,29 @@
+# Terraform variables file - Create terraform.tfvars with your actual values
+
+# AWS Configuration
+aws_region = "us-east-1"
+environment = "production"
+project_name = "my-devops-project"
+
+# VPC and Subnet Configuration - Replace with your actual values
+vpc_id = "vpc-xxxxxxxxxxxxx"
+public_subnet_ids = [
+  "subnet-xxxxxxxxxxxxx",
+  "subnet-yyyyyyyyyyyyy"
+]
+private_subnet_ids = [
+  "subnet-zzzzzzzzzzzzz",
+  "subnet-wwwwwwwwwwwww"
+]
+
+# Docker Image URIs - Replace with your AWS ECR account ID
+backend_image = "123456789012.dkr.ecr.us-east-1.amazonaws.com/my-devops-backend"
+frontend_image = "123456789012.dkr.ecr.us-east-1.amazonaws.com/my-devops-frontend"
+image_tag = "latest"
+
+# ECS Configuration
+backend_desired_count = 2
+frontend_desired_count = 2
+
+# Database Configuration
+mongodb_uri = "mongodb+srv://username:password@cluster.mongodb.net/dbname"

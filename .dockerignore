@@ -1,0 +1,75 @@
+# Root .dockerignore
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Version Control
+.github/
+.gitlab-ci.yml
+.circleci/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.example
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-workspace
+.code-workspace
+
+# Testing
+coverage/
+.nyc_output/
+jest-coverage/
+
+# Logs
+logs/
+*.log
+
+# Temporary
+tmp/
+temp/
+.cache/
+
+# Docker
+Dockerfile.prod
+docker-compose.override.yml
+.dockerignore
+
+# CI/CD
+Jenkinsfile
+.jenkins/
+terraform/
+.terraform/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AWS
+aws/
+awscliv2.zip
+.aws/
